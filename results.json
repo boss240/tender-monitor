@@ -35693,6 +35693,48 @@
     "fetched_at": "2026-11-28T13:17:22.189785"
   },
   {
+    "id": "UA-2026-11-28-001269-a",
+    "_raw_id": "b8a2e56396bd4b3fbd41a55495dcfa38",
+    "title": "Система накопичення електричної енергії потужністю 50 кВт та ємністю не менше 160 кВт·год (Deye SUN-50K + BOS або еквівалент)",
+    "org": "ВІЙСЬКОВА ЧАСТИНА 3047 НАЦІОНАЛЬНОЇ ГВАРДІЇ УКРАЇНИ",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Other",
+    "amount": 1200000.0,
+    "currency": "UAH",
+    "deadline": "2026-12-08",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "active",
+    "url": "https://prozorro.gov.ua/tender/b8a2e56396bd4b3fbd41a55495dcfa38",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-11-28T22:21:54.423684"
+  },
+  {
+    "id": "UA-2026-11-18-004378-a",
+    "_raw_id": "f0f4c35801f14b75bcadecf8c679bd4c",
+    "title": "Акумуляторна батарея BOS – G - Pack 5.1. Pro/ BOS – GМ 5.1. зі стійкою в комплекті",
+    "org": "Макарівська селищна рада",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 420000.0,
+    "currency": "UAH",
+    "deadline": "2026-12-04",
+    "cpvs": [
+      "31440000-2"
+    ],
+    "cpv": "31440000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/f0f4c35801f14b75bcadecf8c679bd4c",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-11-28T22:28:22.028865"
+  },
+  {
     "id": "UA-2026-03-11-009316-a",
     "_raw_id": "7fad1110eac241ee8d461dfe982b6d0e",
     "title": "СИСТЕМИ БЕЗПЕРЕБІЙНОГО ЖИВЛЕННЯ ТИП 1, СИСТЕМИ БЕЗПЕРЕБІЙНОГО ЖИВЛЕННЯ ТИП 2",
@@ -53110,9 +53152,72 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/b862fe65fec34a459c0819eaef1ea7cd",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-11-28T17:56:57.941147"
+  },
+  {
+    "id": "UA-2026-11-13-014316-a",
+    "_raw_id": "906dd1e23eeb420089a69916c396576c",
+    "title": "Комплект обладнання системи безперебійного живлення",
+    "org": "Відокремлений структурний підрозділ \"Олімпійський фаховий коледж імені Івана Піддубного Національного університету фізичного виховання і спорту України\"",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Other",
+    "amount": 1487220.0,
+    "currency": "UAH",
+    "deadline": "2026-11-29",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/906dd1e23eeb420089a69916c396576c",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-11-28T22:32:08.192132"
+  },
+  {
+    "id": "UA-2026-11-13-010199-a",
+    "_raw_id": "0e78d234699b4f9a97204fbb67214d42",
+    "title": "Джерело безперебійного живлення ",
+    "org": "Головне управління Пенсійного фонду України у Київській області",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Other",
+    "amount": 405066.67,
+    "currency": "UAH",
+    "deadline": "2026-11-29",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/0e78d234699b4f9a97204fbb67214d42",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-11-28T22:33:23.428566"
+  },
+  {
+    "id": "UA-2026-11-13-010927-a",
+    "_raw_id": "d4bc0b978b82447f9ad949d06d82f4f2",
+    "title": "Пристрої (джерела) безперебійного живлення та лабораторні блоки (джерела) живлення",
+    "org": "Національний університет \"Львівська політехніка\"",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 1349317.5,
+    "currency": "UAH",
+    "deadline": "2026-11-29",
+    "cpvs": [
+      "31154000-0"
+    ],
+    "cpv": "31154000-0",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/d4bc0b978b82447f9ad949d06d82f4f2",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-11-28T22:34:06.584833"
   },
   {
     "id": "UA-2026-03-31-000589-a",
