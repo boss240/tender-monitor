@@ -255,7 +255,7 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/c2843c7695d54ad5a6efef0bbb5760c7",
-    "is_new": true,
+    "is_new": false,
     "score": 85,
     "fetched_at": "2026-11-29T13:03:24.556390"
   },
@@ -35772,7 +35772,7 @@
     "cpv": "31150000-2",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/1a23e71d2a844ffc95c31d6ada684da7",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-11-29T13:09:05.346231"
   },
@@ -53260,6 +53260,27 @@
     "is_new": false,
     "score": 65,
     "fetched_at": "2026-11-28T22:34:06.584833"
+  },
+  {
+    "id": "UA-2026-11-29-000756-a",
+    "_raw_id": "ab1b1c6d34664e8b98809758528e4529",
+    "title": "Блок живлення Ritar RTPSP 48-48 імпульсний, 48В 1А (48Вт) штекер 5.5/2.5 довжина 1м Q100 або еквівалент",
+    "org": "Військова частина А5100",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Other",
+    "amount": 83100.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/ab1b1c6d34664e8b98809758528e4529",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-11-29T17:45:52.722583"
   },
   {
     "id": "UA-2026-03-31-000589-a",
