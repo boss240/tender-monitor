@@ -12971,6 +12971,48 @@
     "fetched_at": "2026-11-28T00:03:47.608190"
   },
   {
+    "id": "UA-2026-11-25-004966-a",
+    "_raw_id": "f052c02258414bad8aa34e6ed9de37a8",
+    "title": "Інвертор (перетворювач) DEYE",
+    "org": "військова частина А4051",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Inverter",
+    "amount": 80992.5,
+    "currency": "UAH",
+    "deadline": "2026-11-29",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/f052c02258414bad8aa34e6ed9de37a8",
+    "is_new": true,
+    "score": 75,
+    "fetched_at": "2026-11-29T22:20:53.879064"
+  },
+  {
+    "id": "UA-2026-11-24-017466-a",
+    "_raw_id": "4594fa2ed4da4871b55a046d00c1b3ef",
+    "title": "Інвертор (перетворювач) DC-AC (Інвертор гібридний Deye SUN-6K-SG05LP1-EU)",
+    "org": "КЗ \"ПДЮСШ №4\"",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Inverter",
+    "amount": 52000.0,
+    "currency": "UAH",
+    "deadline": "2026-11-30",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/4594fa2ed4da4871b55a046d00c1b3ef",
+    "is_new": true,
+    "score": 75,
+    "fetched_at": "2026-11-29T22:25:38.172638"
+  },
+  {
     "id": "UA-2026-03-20-007871-a",
     "_raw_id": "2081d6a87b5a4cc78c13301d8eb1115e",
     "title": "Інвертори подвійного перетворювання  згідно ДК 021:2015 код 31150000-2 Баласти для розрядних ламп чи трубок",
@@ -35777,6 +35819,48 @@
     "fetched_at": "2026-11-29T13:09:05.346231"
   },
   {
+    "id": "UA-2026-11-25-004891-a",
+    "_raw_id": "52a32a51f4964f2088c76c9ef610347a",
+    "title": "Інвертор (перетворювач) DC-AC",
+    "org": "військова частина А4051",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Inverter",
+    "amount": 115647.5,
+    "currency": "UAH",
+    "deadline": "2026-11-29",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/52a32a51f4964f2088c76c9ef610347a",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-11-29T22:20:58.362048"
+  },
+  {
+    "id": "UA-2026-11-25-014179-a",
+    "_raw_id": "854816d58ccb45c4954ba13ab672b033",
+    "title": "Інвертор (перетворювач) DC-AC",
+    "org": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ІРПІНСЬКА ЦЕНТРАЛЬНА МІСЬКА ЛІКАРНЯ\" ІРПІНСЬКОЇ МІСЬКОЇ РАДИ КИЇВСЬКОЇ ОБЛАСТІ",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Inverter",
+    "amount": 36500.0,
+    "currency": "UAH",
+    "deadline": "2026-11-30",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/854816d58ccb45c4954ba13ab672b033",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-11-29T22:30:42.915151"
+  },
+  {
     "id": "UA-2026-03-11-009316-a",
     "_raw_id": "7fad1110eac241ee8d461dfe982b6d0e",
     "title": "СИСТЕМИ БЕЗПЕРЕБІЙНОГО ЖИВЛЕННЯ ТИП 1, СИСТЕМИ БЕЗПЕРЕБІЙНОГО ЖИВЛЕННЯ ТИП 2",
@@ -53278,7 +53362,7 @@
     "cpv": "31150000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/ab1b1c6d34664e8b98809758528e4529",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-11-29T17:45:52.722583"
   },
@@ -58670,5 +58754,28 @@
     "is_new": false,
     "score": 55,
     "fetched_at": "2026-11-27T13:54:45.453124"
+  },
+  {
+    "id": "UA-2026-11-24-016626-a",
+    "_raw_id": "7e71ccf735794275bf2eaab5e317c19f",
+    "title": "Обладнання та комплектуючі сонячної електростанції з акумуляторною системою накопичення електроенергії",
+    "org": "Військова частина Т0930",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 3239561.8,
+    "currency": "UAH",
+    "deadline": "2026-12-02",
+    "cpvs": [
+      "09330000-1",
+      "09330000-1",
+      "09330000-1"
+    ],
+    "cpv": "09330000-1",
+    "status": "active",
+    "url": "https://prozorro.gov.ua/tender/7e71ccf735794275bf2eaab5e317c19f",
+    "is_new": true,
+    "score": 55,
+    "fetched_at": "2026-11-29T22:25:25.809330"
   }
 ]
