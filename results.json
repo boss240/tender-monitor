@@ -239,6 +239,27 @@
     "fetched_at": "2026-11-21T12:37:47.322848"
   },
   {
+    "id": "UA-2026-11-13-015989-a",
+    "_raw_id": "c2843c7695d54ad5a6efef0bbb5760c7",
+    "title": "Системи резервного електроживлення (гібридний інвертор з акумуляторами)",
+    "org": "Територіальне управління Державної судової адміністрації України в Київській області ",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 19870000.0,
+    "currency": "UAH",
+    "deadline": "2026-11-29",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/c2843c7695d54ad5a6efef0bbb5760c7",
+    "is_new": true,
+    "score": 85,
+    "fetched_at": "2026-11-29T13:03:24.556390"
+  },
+  {
     "id": "UA-2026-03-20-009920-a",
     "_raw_id": "aebdb5ec5893401faea13af58d9813ae",
     "title": "ДК 021:2015 31150000-2 Баласти для розрядних ламп чи трубок (комплект: сонячний інвертор Deye SUN-20K-SG05LP3-EU-SM2, 20 кВт, 3-фазний або «еквівалент»;  акумуляторна батарея Deye SE-G5.1Pro-B LiFePO4 51,2V/100AH, 5120W*h або «еквівалент») для Лебединського закладу загальної середньої освіти І-ІІІ ступенів № 7 Лебединської міської ради Сумської області\n",
@@ -35709,7 +35730,7 @@
     "cpv": "31150000-2",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/b8a2e56396bd4b3fbd41a55495dcfa38",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-11-28T22:21:54.423684"
   },
@@ -35730,9 +35751,30 @@
     "cpv": "31440000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/f0f4c35801f14b75bcadecf8c679bd4c",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-11-28T22:28:22.028865"
+  },
+  {
+    "id": "UA-2026-11-29-000360-a",
+    "_raw_id": "1a23e71d2a844ffc95c31d6ada684da7",
+    "title": "Комплект резервного живлення Deye SUN-6K-SG05LP1-EU, 48 В, 6000 Вт  з АКБ Deye 5.12 кВт/г",
+    "org": "Військова частина А4752",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Other",
+    "amount": 250000.0,
+    "currency": "UAH",
+    "deadline": "2026-12-08",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "active",
+    "url": "https://prozorro.gov.ua/tender/1a23e71d2a844ffc95c31d6ada684da7",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-11-29T13:09:05.346231"
   },
   {
     "id": "UA-2026-03-11-009316-a",
@@ -53173,7 +53215,7 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/906dd1e23eeb420089a69916c396576c",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-11-28T22:32:08.192132"
   },
@@ -53194,7 +53236,7 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/0e78d234699b4f9a97204fbb67214d42",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-11-28T22:33:23.428566"
   },
@@ -53215,7 +53257,7 @@
     "cpv": "31154000-0",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/d4bc0b978b82447f9ad949d06d82f4f2",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-11-28T22:34:06.584833"
   },
