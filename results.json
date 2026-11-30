@@ -12987,7 +12987,7 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/f052c02258414bad8aa34e6ed9de37a8",
-    "is_new": true,
+    "is_new": false,
     "score": 75,
     "fetched_at": "2026-11-29T22:20:53.879064"
   },
@@ -13008,9 +13008,51 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/4594fa2ed4da4871b55a046d00c1b3ef",
-    "is_new": true,
+    "is_new": false,
     "score": 75,
     "fetched_at": "2026-11-29T22:25:38.172638"
+  },
+  {
+    "id": "UA-2026-11-30-001040-a",
+    "_raw_id": "6b3c6be4c0014653943f0cc62eea0b27",
+    "title": "Гібридний інвертор ",
+    "org": "Одеська національна музична академія імені А.В. Нежданової",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Inverter",
+    "amount": 89182.5,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/6b3c6be4c0014653943f0cc62eea0b27",
+    "is_new": true,
+    "score": 75,
+    "fetched_at": "2026-11-30T15:31:09.765748"
+  },
+  {
+    "id": "UA-2026-11-30-001100-a",
+    "_raw_id": "f7fdd8b7e4e9440bb6169708f02a0869",
+    "title": "Інвертор гібридний Deye SUN-20K-SG01НР3-EU-АМ2 ",
+    "org": "ВІДДІЛ ОСВІТИ ЗМІЇВСЬКОЇ МІСЬКОЇ РАДИ ЧУГУЇВСЬКОГО РАЙОНУ ХАРКІВСЬКОЇ ОБЛАСТІ",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Inverter",
+    "amount": 110000.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31155000-7"
+    ],
+    "cpv": "31155000-7",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/f7fdd8b7e4e9440bb6169708f02a0869",
+    "is_new": true,
+    "score": 75,
+    "fetched_at": "2026-11-30T15:32:05.900598"
   },
   {
     "id": "UA-2026-03-20-007871-a",
@@ -35835,7 +35877,7 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/52a32a51f4964f2088c76c9ef610347a",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-11-29T22:20:58.362048"
   },
@@ -35856,9 +35898,51 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/854816d58ccb45c4954ba13ab672b033",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-11-29T22:30:42.915151"
+  },
+  {
+    "id": "UA-2026-11-30-001619-a",
+    "_raw_id": "8f296cf9aeb7410186aaa34f40c330a5",
+    "title": "Акумуляторна батарея ",
+    "org": "Одеська національна музична академія імені А.В. Нежданової",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 124855.5,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31440000-2"
+    ],
+    "cpv": "31440000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/8f296cf9aeb7410186aaa34f40c330a5",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-11-30T15:43:07.346844"
+  },
+  {
+    "id": "UA-2026-11-30-002012-a",
+    "_raw_id": "c96630254fc641b8a4cbdeb857b382ad",
+    "title": "Акумулятори ",
+    "org": "Головне управління Національної поліції в Миколаївській області",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 39000.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31440000-2"
+    ],
+    "cpv": "31440000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/c96630254fc641b8a4cbdeb857b382ad",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-11-30T15:54:31.965860"
   },
   {
     "id": "UA-2026-03-11-009316-a",
@@ -53367,6 +53451,27 @@
     "fetched_at": "2026-11-29T17:45:52.722583"
   },
   {
+    "id": "UA-2026-11-05-010440-a",
+    "_raw_id": "7d3a07a7577549a7a710ae091a6b5c68",
+    "title": "ДК 021:2015: 09330000-1 Сонячна енергія (Комплект системи енергозабезпечення)\n",
+    "org": "Одеський державний університет внутрішніх справ",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Solar",
+    "amount": 1718349.17,
+    "currency": "UAH",
+    "deadline": "2026-11-21",
+    "cpvs": [
+      "09332000-5"
+    ],
+    "cpv": "09332000-5",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/7d3a07a7577549a7a710ae091a6b5c68",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-11-30T15:32:17.320392"
+  },
+  {
     "id": "UA-2026-03-31-000589-a",
     "_raw_id": "03c8f99b32854900b7b10271b8fcd93c",
     "title": "Генератор інверторний Könner&Söhnen KS 4500i",
@@ -54944,6 +55049,27 @@
     "is_new": false,
     "score": 60,
     "fetched_at": "2026-11-27T23:54:40.375454"
+  },
+  {
+    "id": "UA-2026-11-10-011507-a",
+    "_raw_id": "4ca96b666f354db3a4d6bc0b9d89e02a",
+    "title": "Сонячна енергія Сонячна гібридна електростанція в складі: гібридного інвертора, блоком керування високовольтними акумуляторами, акумуляторних модулів, сонячних панелей, заземлення з їх монтажем, підключенням та пусконалагоджувальними роботами (09330000-1)",
+    "org": "Український науково-дослідний інститут спеціальної техніки та судових експертиз Служби безпеки України",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 1582896.85,
+    "currency": "UAH",
+    "deadline": "2026-11-30",
+    "cpvs": [
+      "09330000-1"
+    ],
+    "cpv": "09330000-1",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/4ca96b666f354db3a4d6bc0b9d89e02a",
+    "is_new": true,
+    "score": 60,
+    "fetched_at": "2026-11-30T15:44:59.279223"
   },
   {
     "id": "UA-2026-03-20-008862-a",
@@ -58774,8 +58900,30 @@
     "cpv": "09330000-1",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/7e71ccf735794275bf2eaab5e317c19f",
-    "is_new": true,
+    "is_new": false,
     "score": 55,
     "fetched_at": "2026-11-29T22:25:25.809330"
+  },
+  {
+    "id": "UA-2026-11-30-000427-a",
+    "_raw_id": "6318430843a4420d97496c1719c5e8a3",
+    "title": "Сонячна панель з кріаленням для забезпечення належного функціонування системи безперебійного  живлення Центру надання адміністративних послуг",
+    "org": "Сквирська міська рада",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Solar",
+    "amount": 107280.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "09331000-8",
+      "09331000-8"
+    ],
+    "cpv": "09331000-8",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/6318430843a4420d97496c1719c5e8a3",
+    "is_new": true,
+    "score": 55,
+    "fetched_at": "2026-11-30T15:21:22.275522"
   }
 ]
