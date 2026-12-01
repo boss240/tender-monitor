@@ -5385,7 +5385,7 @@
     "cpv": "31440000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/452940084f784cfab9b60404286a65c1",
-    "is_new": true,
+    "is_new": false,
     "score": 80,
     "fetched_at": "2026-11-30T22:25:53.938642"
   },
@@ -5406,7 +5406,7 @@
     "cpv": "31155000-7",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/315f0294a6304da2b55abacef5b2552c",
-    "is_new": true,
+    "is_new": false,
     "score": 80,
     "fetched_at": "2026-11-30T22:33:07.150898"
   },
@@ -5427,9 +5427,72 @@
     "cpv": "31150000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/536c01b21eef4d5da8ec31317157f258",
-    "is_new": true,
+    "is_new": false,
     "score": 80,
     "fetched_at": "2026-11-30T22:59:14.723299"
+  },
+  {
+    "id": "UA-2026-11-30-016022-a",
+    "_raw_id": "77ae3988cadb4d0f851142dc99fa7ae8",
+    "title": "Гібридний інвертор Deye SUN-20K-SG05LP3-EU-SM2 WiFi (20 kW, 3 фази, 2MPPT, LV)",
+    "org": "КИЇВСЬКИЙ ОБЛАСНИЙ ЦЕНТР СОЦІАЛЬНО-ПСИХОЛОГІЧНОЇ РЕАБІЛІТАЦІЇ ДІТЕЙ \"ПЕРЕЯСЛАВ\"",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Inverter",
+    "amount": 141200.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31155000-7"
+    ],
+    "cpv": "31155000-7",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/77ae3988cadb4d0f851142dc99fa7ae8",
+    "is_new": true,
+    "score": 80,
+    "fetched_at": "2026-12-01T05:40:37.371857"
+  },
+  {
+    "id": "UA-2026-11-30-016245-a",
+    "_raw_id": "0688c4ba31b541db9ccc88f2923081e5",
+    "title": "Акумуляторна батарея та гібридний інвертор",
+    "org": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО БРОВАРСЬКОЇ МІСЬКОЇ РАДИ БРОВАРСЬКОГО РАЙОНУ КИЇВСЬКОЇ ОБЛАСТІ \"ЖИТЛОВО-ЕКСПЛУАТАЦІЙНА КОНТОРА - 4\"",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 159975.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/0688c4ba31b541db9ccc88f2923081e5",
+    "is_new": true,
+    "score": 80,
+    "fetched_at": "2026-12-01T05:44:35.051868"
+  },
+  {
+    "id": "UA-2026-11-26-018841-a",
+    "_raw_id": "7a68cd4a9055490fa50a095a6d618e31",
+    "title": "Комплект резервного живлення трифазний інвертор Deye  SUN-12K-SG05LP3-EU-SM2 та акумуляторні батареї Deye BOS-B-Pack16-A3",
+    "org": "Київська державна академія декоративно-прикладного мистецтва і дизайну імені Михайла Бойчука",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 291833.33,
+    "currency": "UAH",
+    "deadline": "2026-12-01",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/7a68cd4a9055490fa50a095a6d618e31",
+    "is_new": true,
+    "score": 80,
+    "fetched_at": "2026-12-01T06:10:24.788599"
   },
   {
     "id": "UA-2026-03-20-006846-a",
@@ -13134,7 +13197,7 @@
     "cpv": "31150000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/82d31d1ffde24f2a943fc7d0c637719e",
-    "is_new": true,
+    "is_new": false,
     "score": 75,
     "fetched_at": "2026-11-30T22:36:12.869203"
   },
@@ -13155,7 +13218,7 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/92fbce118004466c895e311ea99c5fca",
-    "is_new": true,
+    "is_new": false,
     "score": 75,
     "fetched_at": "2026-11-30T22:53:53.292095"
   },
@@ -13176,9 +13239,30 @@
     "cpv": "31155000-7",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/a4cc40a080104974b666bf0d48b3742f",
-    "is_new": true,
+    "is_new": false,
     "score": 75,
     "fetched_at": "2026-11-30T23:16:08.447755"
+  },
+  {
+    "id": "UA-2026-11-30-015924-a",
+    "_raw_id": "a8aa11407b4c4c01a721e01cf692f8dd",
+    "title": "Станція ДБЖ KAPSUN та інвертор\n",
+    "org": "Комунальний заклад \"Вінницький міський палац дітей та юнацтва імені Лялі Ратушної\"",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Inverter",
+    "amount": 35000.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/a8aa11407b4c4c01a721e01cf692f8dd",
+    "is_new": true,
+    "score": 75,
+    "fetched_at": "2026-12-01T05:38:37.778445"
   },
   {
     "id": "UA-2026-03-20-007871-a",
@@ -36087,7 +36171,7 @@
     "cpv": "31440000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/3f55cb07ed7a4840bbf7905b8ffe0532",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-11-30T22:13:49.880780"
   },
@@ -36108,7 +36192,7 @@
     "cpv": "31440000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/91f32a8e91a048938dabc77a28fa8a41",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-11-30T22:28:00.092081"
   },
@@ -36129,7 +36213,7 @@
     "cpv": "31440000-2",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/92457ff9d4224079954b39c82be7c9b6",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-11-30T22:39:55.953732"
   },
@@ -36150,7 +36234,7 @@
     "cpv": "31155000-7",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/9e7f6ea9b10847a98e1e39411ae7883b",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-11-30T22:57:10.263527"
   },
@@ -53698,7 +53782,7 @@
     "cpv": "31154000-0",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/d462dcb821234037a31cab37e8316042",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-11-30T23:00:07.153178"
   },
@@ -53719,7 +53803,7 @@
     "cpv": "31154000-0",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/be88d4959f2f40e2ad6eb7135b3cb00c",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-11-30T23:04:54.074125"
   },
@@ -53740,7 +53824,7 @@
     "cpv": "31150000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/969ecc350ac347c0af4bd0ff81805c02",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-11-30T23:06:40.612637"
   },
@@ -53761,9 +53845,30 @@
     "cpv": "31154000-0",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/4a989078ce4747cd82cc6b10368d85bf",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-11-30T23:14:04.378966"
+  },
+  {
+    "id": "UA-2026-11-25-018333-a",
+    "_raw_id": "8959b71562f246b69a435263d440ee29",
+    "title": "А.61 – Пристрої безперебійного живлення",
+    "org": "ГРОМАДСЬКА ОРГАНІЗАЦІЯ ФУНДАЦІЯ СУСПІЛЬНО-ПРАВОВИХ КОМУНІКАЦІЙ ЛОГАРДС",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Other",
+    "amount": 55000.0,
+    "currency": "UAH",
+    "deadline": "2026-12-04",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "active",
+    "url": "https://prozorro.gov.ua/tender/8959b71562f246b69a435263d440ee29",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-12-01T05:57:07.275058"
   },
   {
     "id": "UA-2026-03-31-000589-a",
@@ -59237,7 +59342,7 @@
     "cpv": "09330000-1",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/0534fce5c3444311a883279deee08f7c",
-    "is_new": true,
+    "is_new": false,
     "score": 55,
     "fetched_at": "2026-11-30T23:10:19.835567"
   }
