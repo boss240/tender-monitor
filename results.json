@@ -5553,7 +5553,7 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/fb35b60ec38548498d03ddb33f35fc7d",
-    "is_new": true,
+    "is_new": false,
     "score": 80,
     "fetched_at": "2026-12-02T07:05:32.687573"
   },
@@ -5574,7 +5574,7 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/aeccb4ffdcb348c283c74f2b27dfba8a",
-    "is_new": true,
+    "is_new": false,
     "score": 80,
     "fetched_at": "2026-12-02T07:08:36.575574"
   },
@@ -13428,7 +13428,7 @@
     "cpv": "31440000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/0167fed175f04f8aaedd93f50e1093c1",
-    "is_new": true,
+    "is_new": false,
     "score": 75,
     "fetched_at": "2026-12-02T06:46:12.591274"
   },
@@ -13449,7 +13449,7 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/0933488b852e482b8fc6ee5116650194",
-    "is_new": true,
+    "is_new": false,
     "score": 75,
     "fetched_at": "2026-12-02T07:24:46.801765"
   },
@@ -36570,7 +36570,7 @@
     "cpv": "31440000-2",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/3a5f403ce0e64e1a8c4c27373335b3fd",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-12-02T06:58:59.752033"
   },
@@ -36591,9 +36591,156 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/afcb5b04ae254a54ac36562ecb24abd4",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-12-02T07:05:00.725631"
+  },
+  {
+    "id": "UA-2026-12-02-000503-a",
+    "_raw_id": "e7d012c09bee4fca8cad8d515be25a82",
+    "title": "Акумуляторна батарея AGM RITAR RA12-45, Gray Case, 12V 45.0Ah (198 x 166 x169) Q2",
+    "org": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ТОВАРИСТВО ДРУГЕ ВІННИЦЬКЕ ТЕРИТОРІАЛЬНЕ МЕДИЧНЕ ОБ'ЄДНАННЯ",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 169214.4,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31440000-2"
+    ],
+    "cpv": "31440000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/e7d012c09bee4fca8cad8d515be25a82",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-12-02T13:15:52.719743"
+  },
+  {
+    "id": "UA-2026-12-01-018727-a",
+    "_raw_id": "a4527609dab047eda1459da0bb9d85af",
+    "title": "Акумуляторні батареї",
+    "org": "Військова частина А0693",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 278400.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31440000-2"
+    ],
+    "cpv": "31440000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/a4527609dab047eda1459da0bb9d85af",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-12-02T13:40:27.929788"
+  },
+  {
+    "id": "UA-2026-12-02-001982-a",
+    "_raw_id": "c4e916bbaddc4828b2ba690d1d5c6868",
+    "title": "Акумуляторна батарея Canon для плоско панельного детектора",
+    "org": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"КОЛОМИЙСЬКА ЦЕНТРАЛЬНА РАЙОННА ЛІКАРНЯ\" КОЛОМИЙСЬКОЇ МІСЬКОЇ РАДИ",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 94620.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31440000-2"
+    ],
+    "cpv": "31440000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/c4e916bbaddc4828b2ba690d1d5c6868",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-12-02T13:54:58.761220"
+  },
+  {
+    "id": "UA-2026-12-02-001624-a",
+    "_raw_id": "d3b3d55dbc424296b0d1de6555389617",
+    "title": "Акумуляторні батареї",
+    "org": "Відділ культури, молоді, спорту та інформаційної політики виконавчого комітету Путивльської міської ради",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 42000.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31440000-2"
+    ],
+    "cpv": "31440000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/d3b3d55dbc424296b0d1de6555389617",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-12-02T13:55:02.062065"
+  },
+  {
+    "id": "UA-2026-11-27-006420-a",
+    "_raw_id": "fef12addbbda41ad82742e2c338f4204",
+    "title": "Інвертор (перетворювач) DC-AC, Інвертор (перетворювач) DC-AC",
+    "org": "Національний університет \"Чернігівська політехніка\"",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Inverter",
+    "amount": 46110.0,
+    "currency": "UAH",
+    "deadline": "2026-12-02",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/fef12addbbda41ad82742e2c338f4204",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-12-02T14:03:39.887891"
+  },
+  {
+    "id": "UA-2026-11-27-013067-a",
+    "_raw_id": "8615bc2a19f6479ca3b3642acd660dad",
+    "title": "Джерело резервного живлення (блок керування для високовольтних акумуляторів)",
+    "org": "ТЕРИТОРІАЛЬНЕ УПРАВЛІННЯ ДЕРЖАВНОГО БЮРО РОЗСЛІДУВАНЬ, РОЗТАШОВАНЕ У МІСТІ МЕЛІТОПОЛІ",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 41174.33,
+    "currency": "UAH",
+    "deadline": "2026-12-02",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/8615bc2a19f6479ca3b3642acd660dad",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-12-02T14:17:56.153819"
+  },
+  {
+    "id": "UA-2026-12-02-002887-a",
+    "_raw_id": "ba2055a502674b3cb880dc24b477d7b5",
+    "title": "Інвертор (перетворювач) DC-AC",
+    "org": "УПРАВЛІННЯ ОСВІТИ, КУЛЬТУРИ, СІМ'Ї, МОЛОДІ ТА СПОРТУ ВИКОНАВЧИХ ОРГАНІВ МАРАЗЛІЇВСЬКОЇ СІЛЬСЬКОЇ РАДИ БІЛГОРОД-ДНІСТРОВСЬКОГО РАЙОНУ ОДЕСЬКОЇ ОБЛАСТІ",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Inverter",
+    "amount": 127000.0,
+    "currency": "UAH",
+    "deadline": "2026-12-07",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "active",
+    "url": "https://prozorro.gov.ua/tender/ba2055a502674b3cb880dc24b477d7b5",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-12-02T14:19:55.260719"
   },
   {
     "id": "UA-2026-03-11-009316-a",
@@ -54307,7 +54454,7 @@
     "cpv": "31150000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/f3c15e7fbe9342afb35ea7bbc7b7f5d0",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-12-02T06:50:32.388858"
   },
@@ -54328,9 +54475,93 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/40963a0ed42f4c768a73e599bd6a8d43",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-12-02T07:16:36.496994"
+  },
+  {
+    "id": "UA-2026-11-26-006110-a",
+    "_raw_id": "5f748d70c6fa4738b591258391eda031",
+    "title": "Джерело безперебійного живлення ",
+    "org": "Управління державної охорони України",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 35000.0,
+    "currency": "UAH",
+    "deadline": "2026-12-07",
+    "cpvs": [
+      "31154000-0"
+    ],
+    "cpv": "31154000-0",
+    "status": "active",
+    "url": "https://prozorro.gov.ua/tender/5f748d70c6fa4738b591258391eda031",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-12-02T13:20:53.406570"
+  },
+  {
+    "id": "UA-2026-11-17-015935-a",
+    "_raw_id": "819f01cd5bf24774b69f5c258e5bcc08",
+    "title": "31154000-0 Джерела безперебійного живлення",
+    "org": "ГОЛОВНИЙ ОБ'ЄДНАНИЙ ЕЛЕКТРОННО-КОМУНІКАЦІЙНИЙ ВУЗОЛ НАЦІОНАЛЬНОЇ ГВАРДІЇ УКРАЇНИ (ВІЙСЬКОВА ЧАСТИНА 3077)",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Other",
+    "amount": 309826.0,
+    "currency": "UAH",
+    "deadline": "2026-11-30",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/819f01cd5bf24774b69f5c258e5bcc08",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-12-02T13:31:58.408889"
+  },
+  {
+    "id": "UA-2026-11-13-011944-a",
+    "_raw_id": "05e5af5db143431bbf042c82872aeff0",
+    "title": "Джерело живлення",
+    "org": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"КИЇВСЬКИЙ МЕТРОПОЛІТЕН\"",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Other",
+    "amount": 46260.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/05e5af5db143431bbf042c82872aeff0",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-12-02T13:38:18.237532"
+  },
+  {
+    "id": "UA-2026-12-02-002388-a",
+    "_raw_id": "6b77ab67e7ce4fd4827385b0a192882d",
+    "title": "Комплект обладнання системи резервного живлення зі встановленням, монтажем та пусконалагодженням",
+    "org": "Головне управління статистики у Запорізькій області",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Other",
+    "amount": 190000.0,
+    "currency": "UAH",
+    "deadline": "2026-12-18",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "active",
+    "url": "https://prozorro.gov.ua/tender/6b77ab67e7ce4fd4827385b0a192882d",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-12-02T14:09:43.655925"
   },
   {
     "id": "UA-2026-03-31-000589-a",
@@ -59867,7 +60098,7 @@
     "cpv": "09330000-1",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/a19fafc4d3094205a3a754caeaf3931e",
-    "is_new": true,
+    "is_new": false,
     "score": 55,
     "fetched_at": "2026-12-02T06:42:43.269074"
   },
@@ -59889,8 +60120,29 @@
     "cpv": "31682000-0",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/1bdfad5929054165a7d079a2e2b0e956",
-    "is_new": true,
+    "is_new": false,
     "score": 55,
     "fetched_at": "2026-12-02T07:12:13.687373"
+  },
+  {
+    "id": "UA-2026-12-02-002134-a",
+    "_raw_id": "be5ddf67c3594348b633a018de00799d",
+    "title": "Сонячна панель JA Solar JAM72D40-610/LB 610 Wp/, Bifacal N-type",
+    "org": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ТРОСТЯНЕЦЬКИЙ ЦЕНТР ПЕРВИННОЇ МЕДИЧНОЇ ДОПОМОГИ\" ТРОСТЯНЕЦЬКОЇ МІСЬКОЇ РАДИ",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Solar",
+    "amount": 174900.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "09331000-8"
+    ],
+    "cpv": "09331000-8",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/be5ddf67c3594348b633a018de00799d",
+    "is_new": true,
+    "score": 55,
+    "fetched_at": "2026-12-02T14:07:45.475956"
   }
 ]
