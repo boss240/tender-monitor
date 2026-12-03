@@ -13533,9 +13533,30 @@
     "cpv": "31155000-7",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/f5c2b53b0ea141f79f4b0acbd270f83b",
-    "is_new": true,
+    "is_new": false,
     "score": 75,
     "fetched_at": "2026-12-03T12:08:18.636268"
+  },
+  {
+    "id": "UA-2026-12-02-015854-a",
+    "_raw_id": "f4836c8aec2a41fcb2b5a3b74ec6c239",
+    "title": "31440000-2 – Акумуляторні батареї (Акумулятор LiFePO4)",
+    "org": "Комунальне підприємство \"Міськсвітло\" Чернігівської міської ради",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 2836601.66,
+    "currency": "UAH",
+    "deadline": "2026-12-18",
+    "cpvs": [
+      "31440000-2"
+    ],
+    "cpv": "31440000-2",
+    "status": "active",
+    "url": "https://prozorro.gov.ua/tender/f4836c8aec2a41fcb2b5a3b74ec6c239",
+    "is_new": true,
+    "score": 75,
+    "fetched_at": "2026-12-03T18:18:42.372625"
   },
   {
     "id": "UA-2026-03-20-007871-a",
@@ -36948,7 +36969,7 @@
     "cpv": "31150000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/9aa160e76e2a475893a9d297c7b30b83",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-12-03T11:25:49.668027"
   },
@@ -36969,7 +36990,7 @@
     "cpv": "31150000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/964f0eb5052f4a868c8c9ab21488dc2d",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-12-03T11:31:44.056723"
   },
@@ -36990,7 +37011,7 @@
     "cpv": "31150000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/ea29f3eb7e8f4ee9ba365b0e2e6e461a",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-12-03T11:47:05.637300"
   },
@@ -37011,7 +37032,7 @@
     "cpv": "31150000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/1098484f8972443fbc3842317169f263",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-12-03T11:49:29.251533"
   },
@@ -37032,7 +37053,7 @@
     "cpv": "31154000-0",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/fa5620dac7db46aca31bf811f8470600",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-12-03T12:02:39.310186"
   },
@@ -37053,9 +37074,30 @@
     "cpv": "31440000-2",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/d96be7292e664a5a9fbb1ff2e46ee256",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-12-03T12:11:45.922962"
+  },
+  {
+    "id": "UA-2026-12-03-002921-a",
+    "_raw_id": "a058c88600934737b9a62751a8874cf1",
+    "title": "Акумуляторні батереї (ДК 021:2015: 31440000-2 Акумуляторні батареї)",
+    "org": "ГОЛОВНЕ УПРАВЛІННЯ ДЕРЖАВНОЇ СЛУЖБИ УКРАЇНИ З НАДЗВИЧАЙНИХ СИТУАЦІЙ У ВІННИЦЬКІЙ ОБЛАСТІ",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 81045.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31440000-2"
+    ],
+    "cpv": "31440000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/a058c88600934737b9a62751a8874cf1",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-12-03T18:17:05.838859"
   },
   {
     "id": "UA-2026-03-11-009316-a",
@@ -54979,7 +55021,7 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/6938ba4d5be14d269ccae0ea03dc2e04",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-12-03T11:31:09.488879"
   },
@@ -55000,7 +55042,7 @@
     "cpv": "31440000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/dd11d0f2ed6343e4b2ad8c7d3934e9fa",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-12-03T11:31:46.009572"
   },
@@ -55021,7 +55063,7 @@
     "cpv": "31150000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/7315db87a4cc47508682cd34a1d11c13",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-12-03T12:05:06.865203"
   },
@@ -55042,7 +55084,7 @@
     "cpv": "31440000-2",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/14dd6bcb068d4100aafba94ab52f7b90",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-12-03T12:17:11.372564"
   },
@@ -55063,7 +55105,7 @@
     "cpv": "31680000-6",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/402d3927fd7b4990a94c763b18f8550c",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-12-03T12:26:15.173282"
   },
