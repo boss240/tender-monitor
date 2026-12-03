@@ -5595,7 +5595,7 @@
     "cpv": "31150000-2",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/6885a914a7454c6bba698087e265ec58",
-    "is_new": true,
+    "is_new": false,
     "score": 80,
     "fetched_at": "2026-12-03T04:13:04.508693"
   },
@@ -13491,7 +13491,7 @@
     "cpv": "31150000-2",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/17fd66e389734547aaa4da6e82212b4c",
-    "is_new": true,
+    "is_new": false,
     "score": 75,
     "fetched_at": "2026-12-03T03:36:41.458184"
   },
@@ -13512,9 +13512,30 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/c0fd161ee0084a02855e103e6d2c01d4",
-    "is_new": true,
+    "is_new": false,
     "score": 75,
     "fetched_at": "2026-12-03T04:14:50.803586"
+  },
+  {
+    "id": "UA-2026-12-03-001194-a",
+    "_raw_id": "f5c2b53b0ea141f79f4b0acbd270f83b",
+    "title": "Гібридний інвертор",
+    "org": "Київський обласний центр соціальної підтримки дітей і сімей \"Оберіг\"",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Inverter",
+    "amount": 82000.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31155000-7"
+    ],
+    "cpv": "31155000-7",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/f5c2b53b0ea141f79f4b0acbd270f83b",
+    "is_new": true,
+    "score": 75,
+    "fetched_at": "2026-12-03T12:08:18.636268"
   },
   {
     "id": "UA-2026-03-20-007871-a",
@@ -36822,7 +36843,7 @@
     "cpv": "31150000-2",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/7d6dac573f51485d964cf3acc8342e6c",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-12-03T03:31:16.015082"
   },
@@ -36843,7 +36864,7 @@
     "cpv": "31150000-2",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/4ec51f442d19474db335e948cc5b7e3e",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-12-03T03:34:29.361057"
   },
@@ -36864,7 +36885,7 @@
     "cpv": "31440000-2",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/36885bc160a643479192caedb04b3206",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-12-03T04:00:51.550395"
   },
@@ -36885,7 +36906,7 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/2ba3f03c4e794e128b7332ee4cd02812",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-12-03T04:09:07.058458"
   },
@@ -36906,9 +36927,135 @@
     "cpv": "31150000-2",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/efe0929cc72f4f6cbb2334b090f165f0",
-    "is_new": true,
+    "is_new": false,
     "score": 70,
     "fetched_at": "2026-12-03T04:27:32.350513"
+  },
+  {
+    "id": "UA-2026-11-27-005547-a",
+    "_raw_id": "9aa160e76e2a475893a9d297c7b30b83",
+    "title": "Інвертор та акамуляторні батареї",
+    "org": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО СКВИРСЬКОЇ МІСЬКОЇ РАДИ \"СКВИРСЬКИЙ МІСЬКИЙ ЦЕНТР ПЕРВИННОЇ МЕДИКО-САНІТАРНОЇ ДОПОМОГИ\"",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Inverter",
+    "amount": 416666.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/9aa160e76e2a475893a9d297c7b30b83",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-12-03T11:25:49.668027"
+  },
+  {
+    "id": "UA-2026-12-03-000768-a",
+    "_raw_id": "964f0eb5052f4a868c8c9ab21488dc2d",
+    "title": "Джерело безперебійного живлення (ДБЖ) LP UL1250VA 4 Pro (720 Вт)",
+    "org": "ХАРКІВСЬКА ОБЛАСНА РАДА",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Other",
+    "amount": 45630.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/964f0eb5052f4a868c8c9ab21488dc2d",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-12-03T11:31:44.056723"
+  },
+  {
+    "id": "UA-2026-12-03-001402-a",
+    "_raw_id": "ea29f3eb7e8f4ee9ba365b0e2e6e461a",
+    "title": "Комплект резервного живлення  Deye SUN- l2K-SG02LP 1-EU-АМ3 12kW",
+    "org": "КОМУНАЛЬНИЙ ПОЗАШКІЛЬНИЙ МИСТЕЦЬКИЙ ЗАКЛАД \"БОЯРСЬКА ДИТЯЧА ШКОЛА МИСТЕЦТВ\" БОЯРСЬКОЇ МІСЬКОЇ РАДИ",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Other",
+    "amount": 79450.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/ea29f3eb7e8f4ee9ba365b0e2e6e461a",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-12-03T11:47:05.637300"
+  },
+  {
+    "id": "UA-2026-12-03-001466-a",
+    "_raw_id": "1098484f8972443fbc3842317169f263",
+    "title": "Інвертор гібридний 4кВт 24В",
+    "org": "Комунальне підприємство \"Добрий господар\" Бучанської міської ради",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Inverter",
+    "amount": 42000.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/1098484f8972443fbc3842317169f263",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-12-03T11:49:29.251533"
+  },
+  {
+    "id": "UA-2026-11-12-014186-a",
+    "_raw_id": "fa5620dac7db46aca31bf811f8470600",
+    "title": "Блоки безперебійного живлення  (UPS) ",
+    "org": "ОДЕСЬКА МИТНИЦЯ ",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 61250.0,
+    "currency": "UAH",
+    "deadline": "2026-11-28",
+    "cpvs": [
+      "31154000-0"
+    ],
+    "cpv": "31154000-0",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/fa5620dac7db46aca31bf811f8470600",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-12-03T12:02:39.310186"
+  },
+  {
+    "id": "UA-2026-11-27-001281-a",
+    "_raw_id": "d96be7292e664a5a9fbb1ff2e46ee256",
+    "title": "Акумуляторні батареї",
+    "org": "Військова частина А4438",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 403599.9,
+    "currency": "UAH",
+    "deadline": "2026-12-10",
+    "cpvs": [
+      "31440000-2"
+    ],
+    "cpv": "31440000-2",
+    "status": "active",
+    "url": "https://prozorro.gov.ua/tender/d96be7292e664a5a9fbb1ff2e46ee256",
+    "is_new": true,
+    "score": 70,
+    "fetched_at": "2026-12-03T12:11:45.922962"
   },
   {
     "id": "UA-2026-03-11-009316-a",
@@ -54748,7 +54895,7 @@
     "cpv": "31154000-0",
     "status": "new",
     "url": "https://prozorro.gov.ua/tender/6cfc21ec3a434d999a9dcae3fb7d17b9",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-12-03T03:40:00.667476"
   },
@@ -54769,7 +54916,7 @@
     "cpv": "31154000-0",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/57aefe71c6504f9299ecdb0b3c8506a5",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-12-03T03:55:22.934867"
   },
@@ -54790,7 +54937,7 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/ef41e5bff57a43dd862315b4a09c352e",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-12-03T04:22:47.094156"
   },
@@ -54811,9 +54958,114 @@
     "cpv": "31150000-2",
     "status": "urgent",
     "url": "https://prozorro.gov.ua/tender/fefe3c55926a488289f770403858c206",
-    "is_new": true,
+    "is_new": false,
     "score": 65,
     "fetched_at": "2026-12-03T04:52:08.526604"
+  },
+  {
+    "id": "UA-2026-11-17-016353-a",
+    "_raw_id": "6938ba4d5be14d269ccae0ea03dc2e04",
+    "title": "Обладнання для модернізації системи безперебійного електроживлення ",
+    "org": "Спеціалізована антикорупційна прокуратура",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Other",
+    "amount": 311849.45,
+    "currency": "UAH",
+    "deadline": "2026-12-03",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "urgent",
+    "url": "https://prozorro.gov.ua/tender/6938ba4d5be14d269ccae0ea03dc2e04",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-12-03T11:31:09.488879"
+  },
+  {
+    "id": "UA-2026-12-03-000752-a",
+    "_raw_id": "dd11d0f2ed6343e4b2ad8c7d3934e9fa",
+    "title": "Павербанк Hoco 65W100000mAh – 1 шт.  кабель для зарядки універсальний USB-C to DC 100W 1 шт.",
+    "org": "Відділ освіти Марківської селищної ради Луганської області",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 68865.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31440000-2"
+    ],
+    "cpv": "31440000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/dd11d0f2ed6343e4b2ad8c7d3934e9fa",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-12-03T11:31:46.009572"
+  },
+  {
+    "id": "UA-2026-12-03-002196-a",
+    "_raw_id": "7315db87a4cc47508682cd34a1d11c13",
+    "title": "Гібридний інвектор ",
+    "org": "ТОМАШІВСЬКА СІЛЬСЬКА РАДА",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "Other",
+    "amount": 124919.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31150000-2"
+    ],
+    "cpv": "31150000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/7315db87a4cc47508682cd34a1d11c13",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-12-03T12:05:06.865203"
+  },
+  {
+    "id": "UA-2026-12-03-002578-a",
+    "_raw_id": "14dd6bcb068d4100aafba94ab52f7b90",
+    "title": "Акамуляторна батарея",
+    "org": "ТОМАШІВСЬКА СІЛЬСЬКА РАДА",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 198000.0,
+    "currency": "UAH",
+    "deadline": "",
+    "cpvs": [
+      "31440000-2"
+    ],
+    "cpv": "31440000-2",
+    "status": "new",
+    "url": "https://prozorro.gov.ua/tender/14dd6bcb068d4100aafba94ab52f7b90",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-12-03T12:17:11.372564"
+  },
+  {
+    "id": "UA-2026-12-02-013191-a",
+    "_raw_id": "402d3927fd7b4990a94c763b18f8550c",
+    "title": "Система резервного електроживлення (гібридний інвертор з акумуляторами)",
+    "org": "КРИВОРІЗЬКИЙ МІСЬКИЙ ВІДДІЛ УПРАВЛІННЯ ПОЛІЦІЇ ОХОРОНИ В ДНІПРОПЕТРОВСЬКІЙ ОБЛАСТІ",
+    "source": "prozorro",
+    "platform": "prozorro",
+    "type": "BESS",
+    "amount": 1541666.67,
+    "currency": "UAH",
+    "deadline": "2026-12-18",
+    "cpvs": [
+      "31680000-6"
+    ],
+    "cpv": "31680000-6",
+    "status": "active",
+    "url": "https://prozorro.gov.ua/tender/402d3927fd7b4990a94c763b18f8550c",
+    "is_new": true,
+    "score": 65,
+    "fetched_at": "2026-12-03T12:26:15.173282"
   },
   {
     "id": "UA-2026-03-31-000589-a",
@@ -60416,7 +60668,7 @@
     "cpv": "09330000-1",
     "status": "active",
     "url": "https://prozorro.gov.ua/tender/8c6405f48629448aa4fad041c8f65df5",
-    "is_new": true,
+    "is_new": false,
     "score": 55,
     "fetched_at": "2026-12-03T03:35:42.955592"
   }
